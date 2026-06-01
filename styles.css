@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: rgba(199, 122, 237, 0.466);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+
+}
+.quote-app{
+    background-color: #fff;
+    width: 500px;
+}
+.quote-app{
+    border-radius: 15px;
+    padding: 30px;
+}
+.quote-app h2{
+    text-align: center;
+    padding: 10px;
+    font-size: 35px;
+    position: relative;
+}
+.quote-app h2::after{
+    content: "";
+    width: 80px;
+    height: 4px;
+    background-color: rgb(0, 174, 255);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.quote-app h3{
+    padding: 30px 0;
+    font-weight: 500;
+    font-size: 22px;
+    text-align: center;
+}
+.quote-app h3::before{
+    content: '"';
+}
+.quote-app h3::after{
+    content: '"';
+}
+.quote-app img{
+    width: 30px;
+}
+.quote-app p{
+    text-align: right;
+    font-size: 21px;
+    font-style: italic;
+    padding-bottom: 20px;
+}
+.quote-app p::before{
+    content: "~";
+    color: rgb(0, 174, 255);
+    font-weight: 600;
+    margin-right: 5px;
+    font-size: 30px;
+}
+.btns{
+    display: flex;
+    justify-content: center;
+}
+.btns button{
+    background-color: rgb(0, 174, 255);
+    border-radius: 40px;
+    border: 1px solid rgb(0, 174, 255);
+    outline: 0;
+    padding: 10px 40px;
+    color: #fff;
+    font-size: 17px;
+}
+.btns button:nth-child(2){
+    background-color: #fff;
+    color: #333;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
